@@ -1,0 +1,76 @@
+{
+ "fit_id": "sim_hdf_f4",
+ "n_draws": 200,
+ "definition": "mean of the upper-triangle entries of the 7x7 block of E[L L^T]",
+ "numbers": {
+  "promotion": {
+   "id": "num:086",
+   "parameter_indices": [
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37
+   ],
+   "parameters": [
+    "Coffee - Promo",
+    "Paper Towels - Promo",
+    "Soda - Promo",
+    "Toilet Paper - Promo",
+    "Cereal - Promo",
+    "Mustard - Promo",
+    "Ketchup - Promo"
+   ],
+   "value": 0.20498258892533047,
+   "value_at_mean_cholesky": 0.19624820875161672
+  },
+  "private_label_intercepts": {
+   "id": "num:087",
+   "parameter_indices": [
+    2,
+    5,
+    10,
+    14,
+    19,
+    21,
+    23
+   ],
+   "parameters": [
+    "Coffee - Brand 4",
+    "Paper Towels - Brand 4",
+    "Soda - Brand 6",
+    "Toilet Paper - Brand 5",
+    "Cereal - Brand 6",
+    "Mustard - Brand 3",
+    "Ketchup - Brand 3"
+   ],
+   "value": 0.23513437149065075,
+   "value_at_mean_cholesky": 0.23338961479429896
+  },
+  "price": {
+   "id": "num:088",
+   "parameter_indices": [
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36
+   ],
+   "parameters": [
+    "Coffee - Price",
+    "Paper Towels - Price",
+    "Soda - Price",
+    "Toilet Paper - Price",
+    "Cereal - Price",
+    "Mustard - Price",
+    "Ketchup - Price"
+   ],
+   "value": 0.12395542495841257,
+   "value_at_mean_cholesky": 0.10615926175840207
+  }
+ }
+}

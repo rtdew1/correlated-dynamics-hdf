@@ -1,0 +1,72 @@
+{
+ "exhibit": "Table 15 (tab:reasonable_elas)",
+ "fits": {
+  "hdf": "sim_hdf_f4",
+  "gpdh": "sim_gpdh"
+ },
+ "periods": "0-43 (training)",
+ "upper_quantile": 0.975,
+ "units": "percentage points, HDF share minus GPDH share",
+ "rows": {
+  "posterior_mean_below_zero": {
+   "Cereal": -14.500000000000002,
+   "Coffee": -3.7999999999999923,
+   "Ketchup": -1.200000000000001,
+   "Mustard": -18.400000000000006,
+   "Paper Towels": -17.8,
+   "Soda": -6.400000000000006,
+   "Toilet Paper": -2.6000000000000023
+  },
+  "interval_below_zero": {
+   "Cereal": -1.6,
+   "Coffee": 15.1,
+   "Ketchup": 5.099999999999999,
+   "Mustard": 0.1,
+   "Paper Towels": 0.2,
+   "Soda": 5.8,
+   "Toilet Paper": 9.600000000000003
+  }
+ },
+ "shares": {
+  "HDF": {
+   "mean_never_above_zero": {
+    "Cereal": 0.653,
+    "Coffee": 0.933,
+    "Ketchup": 0.963,
+    "Mustard": 0.363,
+    "Paper Towels": 0.264,
+    "Soda": 0.693,
+    "Toilet Paper": 0.897
+   },
+   "upper_never_above_zero": {
+    "Cereal": 0.094,
+    "Coffee": 0.307,
+    "Ketchup": 0.517,
+    "Mustard": 0.002,
+    "Paper Towels": 0.004,
+    "Soda": 0.193,
+    "Toilet Paper": 0.539
+   }
+  },
+  "GPDH": {
+   "mean_never_above_zero": {
+    "Cereal": 0.798,
+    "Coffee": 0.971,
+    "Ketchup": 0.975,
+    "Mustard": 0.547,
+    "Paper Towels": 0.442,
+    "Soda": 0.757,
+    "Toilet Paper": 0.923
+   },
+   "upper_never_above_zero": {
+    "Cereal": 0.11,
+    "Coffee": 0.156,
+    "Ketchup": 0.466,
+    "Mustard": 0.001,
+    "Paper Towels": 0.002,
+    "Soda": 0.135,
+    "Toilet Paper": 0.443
+   }
+  }
+ }
+}

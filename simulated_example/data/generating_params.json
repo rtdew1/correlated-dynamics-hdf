@@ -1,0 +1,22 @@
+{
+  "what": "Generating parameters of the synthetic panel, from the paper HDF chain (simulated_example/README.md)",
+  "source_chain": "hdf_v1_f4_m32 (the paper's HDF chain, January 2024)",
+  "source_chain_file": "mcdh2_f4_m32-2024-01-15-23_57_01.nc",
+  "source_chain_draws": 200,
+  "factor_paths": "posterior mean over draws of mean_function + chol(K) z, Matern-3/2, jitter 1e-6",
+  "household_parameters": "resampled with replacement from the real households' posterior-mean (alpha_i, w_i) vectors, plus N(0, (noise_fraction x cross-household SD)^2) noise per element (w on the unconstrained scale), rows shuffled",
+  "noise_fraction": 0.25,
+  "n_pool": 5000,
+  "seed": 20261103,
+  "n_factors": 4,
+  "n_quarters": 48,
+  "n_coefficients": 38,
+  "posterior_mean_inv_ls": [
+    0.1257260226551446,
+    0.14109402397951556,
+    0.12630053530092175,
+    0.1868679186319692
+  ],
+  "no_iri_row": "No IRI row, no real household's parameters and no household index are written.",
+  "runtime_s": 10.4
+}

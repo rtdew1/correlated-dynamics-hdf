@@ -1,0 +1,19 @@
+\begin{table}[!h]
+  \centering
+  \resizebox{0.65\textwidth}{!}{
+  \begin{tabular}{lccccccc}
+  \toprule
+   & Coffee & PT & Soda & TP & Cereal & Must. & Ket. \\
+  \midrule
+  Coffee & 1 & 0.404 & 0.151 & 0.518 & 0.313 & \textcolor{gray!50}{0.027} & 0.263 \\
+  PT & 0.404 & 1 & 0.111 & 0.364 & 0.205 & 0.316 & 0.435 \\
+  Soda & 0.151 & 0.111 & 1 & \textcolor{gray!50}{0.078} & 0.153 & \textcolor{gray!50}{0.045} & \textcolor{gray!50}{-0.077} \\
+  TP & 0.518 & 0.364 & \textcolor{gray!50}{0.078} & 1 & 0.209 & \textcolor{gray!50}{0.033} & 0.372 \\
+  Cereal & 0.313 & 0.205 & 0.153 & 0.209 & 1 & \textcolor{gray!50}{-0.066} & \textcolor{gray!50}{0.066} \\
+  Mustard & \textcolor{gray!50}{0.027} & 0.316 & \textcolor{gray!50}{0.045} & \textcolor{gray!50}{0.033} & \textcolor{gray!50}{-0.066} & 1 & 0.202 \\
+  Ketchup & 0.263 & 0.435 & \textcolor{gray!50}{-0.077} & 0.372 & \textcolor{gray!50}{0.066} & 0.202 & 1 \\
+  \bottomrule
+  \end{tabular}
+  }
+  \caption{Posterior mean estimate of the submatrix of $\Lambda_\omega$ corresponding to promotion variables. Grey values indicate correlations whose 95\% credible intervals include zero. ``PT'' stands for Paper Towels; ``TP'' stands for Toilet Paper.}
+\end{table}

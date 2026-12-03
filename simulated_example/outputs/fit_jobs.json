@@ -1,0 +1,35 @@
+{
+  "what": "GPU fits of the simulated example at the paper's settings, one GPU job each (one NVIDIA GPU with 45 GB of memory, 6 CPU cores, 56 GB of RAM): wall time and chain",
+  "jobs": [
+    {
+      "fit": "sim_hdf_f4",
+      "state": "COMPLETED",
+      "wall": "00:48:10",
+      "wall_s": 2890,
+      "wall_min": 48.2,
+      "start": "2026-12-03T12:04:58",
+      "end": "2026-12-03T12:53:08",
+      "chain": "simulated_example/outputs/chains/sim_hdf_f4-2026-12-03-12_05_33.nc"
+    },
+    {
+      "fit": "sim_gpdh",
+      "state": "COMPLETED",
+      "wall": "00:58:37",
+      "wall_s": 3517,
+      "wall_min": 58.6,
+      "start": "2026-12-03T12:12:09",
+      "end": "2026-12-03T13:10:46",
+      "chain": "simulated_example/outputs/chains/sim_gpdh-2026-12-03-12_12_27.nc"
+    },
+    {
+      "fit": "sim_cml",
+      "state": "COMPLETED",
+      "wall": "00:15:05",
+      "wall_s": 905,
+      "wall_min": 15.1,
+      "start": "2026-12-03T12:16:29",
+      "end": "2026-12-03T12:31:34",
+      "chain": "simulated_example/outputs/chains/sim_cml-2026-12-03-12_16_59.nc"
+    }
+  ]
+}

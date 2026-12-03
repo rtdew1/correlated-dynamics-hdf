@@ -1,0 +1,153 @@
+{
+  "exhibits": [
+    "Table 2 layout (HDF, CML, GPDH)",
+    "Table 9 layout (HDF, CML, GPDH)"
+  ],
+  "script": "scripts/exhibits/tab02_performance_by_category.py",
+  "inputs": [
+    {
+      "name": "holdout_metrics_sim_hdf_f4.json",
+      "path": "simulated_example/outputs/metrics/holdout_metrics_sim_hdf_f4.json",
+      "source": "regenerated"
+    },
+    {
+      "name": "holdout_metrics_sim_cml.json",
+      "path": "simulated_example/outputs/metrics/holdout_metrics_sim_cml.json",
+      "source": "regenerated"
+    },
+    {
+      "name": "holdout_metrics_sim_gpdh.json",
+      "path": "simulated_example/outputs/metrics/holdout_metrics_sim_gpdh.json",
+      "source": "regenerated"
+    }
+  ],
+  "categories": [
+    "Coffee",
+    "Paper Towels",
+    "Soda",
+    "Toilet Paper",
+    "Cereal",
+    "Mustard",
+    "Ketchup"
+  ],
+  "models": [
+    "HDF",
+    "CML",
+    "GPDH"
+  ],
+  "bold_rule": "row maximum of the unrounded value across the 3 models",
+  "values": {
+    "HDF": {
+      "Coffee": {
+        "acc": 0.8078358208955224,
+        "prec": 0.7216453507468564,
+        "rec": 0.6311306708727393
+      },
+      "Paper Towels": {
+        "acc": 0.7482960077896786,
+        "prec": 0.6018535554010136,
+        "rec": 0.5757762713230171
+      },
+      "Soda": {
+        "acc": 0.6308749767787479,
+        "prec": 0.602730257119528,
+        "rec": 0.5518309789329162
+      },
+      "Toilet Paper": {
+        "acc": 0.7434956637758505,
+        "prec": 0.7169870963951805,
+        "rec": 0.6968024903408552
+      },
+      "Cereal": {
+        "acc": 0.5502206911400581,
+        "prec": 0.5381837201858485,
+        "rec": 0.49143085763943245
+      },
+      "Mustard": {
+        "acc": 0.7331081081081081,
+        "prec": 0.7239189663348743,
+        "rec": 0.6517666570808368
+      },
+      "Ketchup": {
+        "acc": 0.7775919732441472,
+        "prec": 0.7265555598033454,
+        "rec": 0.6833814028331862
+      }
+    },
+    "CML": {
+      "Coffee": {
+        "acc": 0.7854477611940298,
+        "prec": 0.7312752416823043,
+        "rec": 0.5544714209760796
+      },
+      "Paper Towels": {
+        "acc": 0.6368062317429406,
+        "prec": 0.5115519262852056,
+        "rec": 0.5352177161241759
+      },
+      "Soda": {
+        "acc": 0.5881478729333086,
+        "prec": 0.5692260738237934,
+        "rec": 0.49678886255335986
+      },
+      "Toilet Paper": {
+        "acc": 0.657104736490994,
+        "prec": 0.6402646548536229,
+        "rec": 0.6046673792083779
+      },
+      "Cereal": {
+        "acc": 0.4912261815050059,
+        "prec": 0.47965228411960875,
+        "rec": 0.3932709876907743
+      },
+      "Mustard": {
+        "acc": 0.6976351351351351,
+        "prec": 0.691465598944525,
+        "rec": 0.6210117417906443
+      },
+      "Ketchup": {
+        "acc": 0.7750836120401338,
+        "prec": 0.7241713510370227,
+        "rec": 0.6871190236447832
+      }
+    },
+    "GPDH": {
+      "Coffee": {
+        "acc": 0.800839552238806,
+        "prec": 0.7137202415679818,
+        "rec": 0.597514005224408
+      },
+      "Paper Towels": {
+        "acc": 0.7565725413826679,
+        "prec": 0.659286509133694,
+        "rec": 0.5519115540068453
+      },
+      "Soda": {
+        "acc": 0.6225153260263794,
+        "prec": 0.5859582506202602,
+        "rec": 0.5414217309751207
+      },
+      "Toilet Paper": {
+        "acc": 0.7321547698465644,
+        "prec": 0.6985552089010131,
+        "rec": 0.6868722467501804
+      },
+      "Cereal": {
+        "acc": 0.5338572505113576,
+        "prec": 0.5148403485427974,
+        "rec": 0.4711488770509971
+      },
+      "Mustard": {
+        "acc": 0.6959459459459459,
+        "prec": 0.7031971180907352,
+        "rec": 0.5978619629170191
+      },
+      "Ketchup": {
+        "acc": 0.7775919732441472,
+        "prec": 0.7220770378295255,
+        "rec": 0.6900356542034217
+      }
+    }
+  },
+  "runtime_s": 0.0
+}

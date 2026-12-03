@@ -1,0 +1,373 @@
+{
+ "exhibit": "Table 14",
+ "fit_id": "sim_hdf_f4",
+ "n_draws": 200,
+ "estimate": "(E[L])(E[L])^T; grey = 95% interval of per-draw L L^T includes zero",
+ "parameters": [
+  "Coffee - Brand 4",
+  "Paper Towels - Brand 4",
+  "Soda - Brand 6",
+  "Toilet Paper - Brand 5",
+  "Cereal - Brand 6",
+  "Mustard - Brand 3",
+  "Ketchup - Brand 3"
+ ],
+ "cells": [
+  {
+   "row": "Coffee",
+   "col": "Coffee",
+   "value": 0.9933300727899634,
+   "printed": "1",
+   "grey": false
+  },
+  {
+   "row": "Coffee",
+   "col": "PT",
+   "value": 0.1535221750116406,
+   "printed": "0.154",
+   "grey": false
+  },
+  {
+   "row": "Coffee",
+   "col": "Soda",
+   "value": 0.21691333606945132,
+   "printed": "0.217",
+   "grey": false
+  },
+  {
+   "row": "Coffee",
+   "col": "TP",
+   "value": 0.10857949681400181,
+   "printed": "0.109",
+   "grey": true
+  },
+  {
+   "row": "Coffee",
+   "col": "Cereal",
+   "value": 0.2689379392226018,
+   "printed": "0.269",
+   "grey": false
+  },
+  {
+   "row": "Coffee",
+   "col": "Must.",
+   "value": 0.3309721848532365,
+   "printed": "0.331",
+   "grey": false
+  },
+  {
+   "row": "Coffee",
+   "col": "Ket.",
+   "value": 0.437794297165515,
+   "printed": "0.438",
+   "grey": false
+  },
+  {
+   "row": "PT",
+   "col": "Coffee",
+   "value": 0.1535221750116406,
+   "printed": "0.154",
+   "grey": false
+  },
+  {
+   "row": "PT",
+   "col": "PT",
+   "value": 0.9941860585665874,
+   "printed": "1",
+   "grey": false
+  },
+  {
+   "row": "PT",
+   "col": "Soda",
+   "value": 0.09683452066115614,
+   "printed": "0.097",
+   "grey": false
+  },
+  {
+   "row": "PT",
+   "col": "TP",
+   "value": 0.45837378586630545,
+   "printed": "0.458",
+   "grey": false
+  },
+  {
+   "row": "PT",
+   "col": "Cereal",
+   "value": 0.2517871610085878,
+   "printed": "0.252",
+   "grey": false
+  },
+  {
+   "row": "PT",
+   "col": "Must.",
+   "value": 0.4977432089232538,
+   "printed": "0.498",
+   "grey": false
+  },
+  {
+   "row": "PT",
+   "col": "Ket.",
+   "value": 0.09751280931039276,
+   "printed": "0.098",
+   "grey": false
+  },
+  {
+   "row": "Soda",
+   "col": "Coffee",
+   "value": 0.21691333606945132,
+   "printed": "0.217",
+   "grey": false
+  },
+  {
+   "row": "Soda",
+   "col": "PT",
+   "value": 0.09683452066115614,
+   "printed": "0.097",
+   "grey": false
+  },
+  {
+   "row": "Soda",
+   "col": "Soda",
+   "value": 0.9830185756195045,
+   "printed": "1",
+   "grey": false
+  },
+  {
+   "row": "Soda",
+   "col": "TP",
+   "value": 0.2041494989021565,
+   "printed": "0.204",
+   "grey": false
+  },
+  {
+   "row": "Soda",
+   "col": "Cereal",
+   "value": 0.21071677630881364,
+   "printed": "0.211",
+   "grey": false
+  },
+  {
+   "row": "Soda",
+   "col": "Must.",
+   "value": 0.1729066477370913,
+   "printed": "0.173",
+   "grey": false
+  },
+  {
+   "row": "Soda",
+   "col": "Ket.",
+   "value": 0.23574068422211247,
+   "printed": "0.236",
+   "grey": false
+  },
+  {
+   "row": "TP",
+   "col": "Coffee",
+   "value": 0.10857949681400181,
+   "printed": "0.109",
+   "grey": true
+  },
+  {
+   "row": "TP",
+   "col": "PT",
+   "value": 0.45837378586630545,
+   "printed": "0.458",
+   "grey": false
+  },
+  {
+   "row": "TP",
+   "col": "Soda",
+   "value": 0.2041494989021565,
+   "printed": "0.204",
+   "grey": false
+  },
+  {
+   "row": "TP",
+   "col": "TP",
+   "value": 0.9299023432464784,
+   "printed": "1",
+   "grey": false
+  },
+  {
+   "row": "TP",
+   "col": "Cereal",
+   "value": 0.0764667316411214,
+   "printed": "0.076",
+   "grey": false
+  },
+  {
+   "row": "TP",
+   "col": "Must.",
+   "value": 0.32366941616226347,
+   "printed": "0.324",
+   "grey": false
+  },
+  {
+   "row": "TP",
+   "col": "Ket.",
+   "value": 0.0398756935972469,
+   "printed": "0.040",
+   "grey": true
+  },
+  {
+   "row": "Cereal",
+   "col": "Coffee",
+   "value": 0.2689379392226018,
+   "printed": "0.269",
+   "grey": false
+  },
+  {
+   "row": "Cereal",
+   "col": "PT",
+   "value": 0.2517871610085878,
+   "printed": "0.252",
+   "grey": false
+  },
+  {
+   "row": "Cereal",
+   "col": "Soda",
+   "value": 0.21071677630881364,
+   "printed": "0.211",
+   "grey": false
+  },
+  {
+   "row": "Cereal",
+   "col": "TP",
+   "value": 0.0764667316411214,
+   "printed": "0.076",
+   "grey": false
+  },
+  {
+   "row": "Cereal",
+   "col": "Cereal",
+   "value": 0.9706250043470979,
+   "printed": "1",
+   "grey": false
+  },
+  {
+   "row": "Cereal",
+   "col": "Must.",
+   "value": 0.22382066487629323,
+   "printed": "0.224",
+   "grey": false
+  },
+  {
+   "row": "Cereal",
+   "col": "Ket.",
+   "value": 0.3081274101183127,
+   "printed": "0.308",
+   "grey": false
+  },
+  {
+   "row": "Mustard",
+   "col": "Coffee",
+   "value": 0.3309721848532365,
+   "printed": "0.331",
+   "grey": false
+  },
+  {
+   "row": "Mustard",
+   "col": "PT",
+   "value": 0.4977432089232538,
+   "printed": "0.498",
+   "grey": false
+  },
+  {
+   "row": "Mustard",
+   "col": "Soda",
+   "value": 0.1729066477370913,
+   "printed": "0.173",
+   "grey": false
+  },
+  {
+   "row": "Mustard",
+   "col": "TP",
+   "value": 0.32366941616226347,
+   "printed": "0.324",
+   "grey": false
+  },
+  {
+   "row": "Mustard",
+   "col": "Cereal",
+   "value": 0.22382066487629323,
+   "printed": "0.224",
+   "grey": false
+  },
+  {
+   "row": "Mustard",
+   "col": "Must.",
+   "value": 0.9527256510286733,
+   "printed": "1",
+   "grey": false
+  },
+  {
+   "row": "Mustard",
+   "col": "Ket.",
+   "value": 0.18673747220872386,
+   "printed": "0.187",
+   "grey": false
+  },
+  {
+   "row": "Ketchup",
+   "col": "Coffee",
+   "value": 0.437794297165515,
+   "printed": "0.438",
+   "grey": false
+  },
+  {
+   "row": "Ketchup",
+   "col": "PT",
+   "value": 0.09751280931039276,
+   "printed": "0.098",
+   "grey": false
+  },
+  {
+   "row": "Ketchup",
+   "col": "Soda",
+   "value": 0.23574068422211247,
+   "printed": "0.236",
+   "grey": false
+  },
+  {
+   "row": "Ketchup",
+   "col": "TP",
+   "value": 0.0398756935972469,
+   "printed": "0.040",
+   "grey": true
+  },
+  {
+   "row": "Ketchup",
+   "col": "Cereal",
+   "value": 0.3081274101183127,
+   "printed": "0.308",
+   "grey": false
+  },
+  {
+   "row": "Ketchup",
+   "col": "Must.",
+   "value": 0.18673747220872386,
+   "printed": "0.187",
+   "grey": false
+  },
+  {
+   "row": "Ketchup",
+   "col": "Ket.",
+   "value": 0.9159837232353422,
+   "printed": "1",
+   "grey": false
+  }
+ ],
+ "diagonal_of_estimate": [
+  0.9933300727899634,
+  0.9941860585665874,
+  0.9830185756195045,
+  0.9299023432464784,
+  0.9706250043470979,
+  0.9527256510286733,
+  0.9159837232353422
+ ],
+ "n_offdiag": 21,
+ "n_grey": 2,
+ "n_negative_significant": 0,
+ "offdiag_mean": 0.23338961479429896
+}

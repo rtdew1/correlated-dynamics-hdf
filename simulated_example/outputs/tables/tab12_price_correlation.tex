@@ -1,0 +1,20 @@
+\begin{table}[!h]
+  \centering
+  \resizebox{0.65\textwidth}{!}{
+  \begin{tabular}{lccccccc}
+  \toprule
+   & Coffee & PT & Soda & TP & Cereal & Must. & Ket. \\
+  \midrule
+  Coffee & 1 & 0.163 & 0.174 & 0.263 & 0.363 & \textcolor{gray!50}{0.008} & 0.152 \\
+  PT & 0.163 & 1 & -0.260 & \textcolor{gray!50}{-0.062} & 0.288 & 0.444 & -0.159 \\
+  Soda & 0.174 & -0.260 & 1 & \textcolor{gray!50}{0.086} & 0.240 & -0.174 & 0.262 \\
+  TP & 0.263 & \textcolor{gray!50}{-0.062} & \textcolor{gray!50}{0.086} & 1 & 0.262 & \textcolor{gray!50}{-0.146} & 0.210 \\
+  Cereal & 0.363 & 0.288 & 0.240 & 0.262 & 1 & 0.149 & 0.133 \\
+  Mustard & \textcolor{gray!50}{0.008} & 0.444 & -0.174 & \textcolor{gray!50}{-0.146} & 0.149 & 1 & -0.166 \\
+  Ketchup & 0.152 & -0.159 & 0.262 & 0.210 & 0.133 & -0.166 & 1 \\
+  \bottomrule
+  \end{tabular}
+  }
+  \caption{Posterior mean estimate of the submatrix of $\Lambda_\omega$ corresponding to price variables. Grey values indicate correlations whose 95\% credible intervals include zero. ``PT'' stands for Paper Towels; ``TP'' stands for Toilet Paper.}
+  \label{tab:price-correlation}
+\end{table}

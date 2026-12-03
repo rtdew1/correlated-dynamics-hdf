@@ -1,0 +1,14 @@
+# Licensed IRI panel: never committed (see data/README.md)
+cat.csv
+# Chains, caches and arrays are outputs, rebuilt by the scripts (simulated_example/.gitignore keeps its truth)
+*.nc
+*.pkl
+*.npz
+*.h5
+.venv/
+venv/
+.uv_cache/
+.uv_python/
+__pycache__/
+.DS_Store
+logs/

@@ -1,0 +1,11 @@
+# The simulation's inputs are committed: data/category_calibration.json, data/generating_params.npz and its record
+# data/generating_params.json. What simulate_panel.py writes is not: run_example.sh writes it on every run, the same
+# files each time (the repository-level rules already ignore cat.csv and *.npz).
+data/cat.csv
+data/category_table.csv
+data/*_brand_table.csv
+data/truth.npz
+data/sim_provenance.json
+!data/generating_params.npz
+# Chains and the exhibit cache are rebuilt by run_example.sh (hundreds of MB).
+outputs/chains/

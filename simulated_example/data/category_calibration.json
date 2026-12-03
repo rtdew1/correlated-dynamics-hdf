@@ -1,0 +1,206 @@
+{
+  "what": "Category-level aggregates of the IRI panel (data/cat.csv), the only quantities the synthetic panel in simulated_example/ takes from the real data. Nothing below category level is recorded: no brand, household, store or week statistic.",
+  "fields": {
+    "n_brands": "number of brands in the category, the composite brand (sub_id 0) not counted; also in the public lookup tables",
+    "purchases_per_household_quarter": "rows with a non-composite brand chosen / (all households x quarters)",
+    "log_price_mean": "mean of log price pooled over all rows and all brand columns of the category",
+    "log_price_sd": "standard deviation of log price, pooled the same way",
+    "promotion_frequency": "share of (row, brand) cells of the category with promotion > 0",
+    "price_variance_shares": "shares of the log-price variance over the same cells: between brands, quarter movement common to the brands, brand-specific quarter movement, within a brand-quarter (sums of squares of the four parts, normalized to sum to one)",
+    "price_quarter_persistence": "lag-1 autocorrelation over quarters of the common movement and, averaged over brands, of the brand-specific movement",
+    "n_quarters": "quarters in the panel",
+    "n_periods_holdout": "last quarters held out for forecasting in the paper",
+    "purchases_per_household_total": "sum over categories of purchases_per_household_quarter x n_quarters",
+    "household_activity": "panel-level summaries of how purchases spread over households, categories and quarters (targets), the occasion model parameters fitted to them (parameters) and the summaries the fitted model achieves (achieved); see the docstring of simulated_example/calibrate_categories.py"
+  },
+  "agreement": "IRI data agreement 3(b)(i) forbids disclosure below category level and 3(b)(iii) any electronic distribution of the data; these aggregates are at category level.",
+  "n_quarters": 48,
+  "n_periods_holdout": 4,
+  "categories": {
+    "coffee": {
+      "category_id": 1,
+      "n_brands": 4,
+      "purchases_per_household_quarter": 0.7631758809234508,
+      "log_price_mean": 1.4618798147263024,
+      "log_price_sd": 0.3272009799319999,
+      "promotion_frequency": 0.43315942952056247,
+      "price_variance_shares": {
+        "between_brands": 0.22529195787763473,
+        "common_quarter": 0.4897428052178304,
+        "brand_quarter": 0.019373918885133373,
+        "within_brand_quarter": 0.2655913180194015
+      },
+      "price_quarter_persistence": {
+        "common_quarter": 0.9882276414625154,
+        "brand_quarter": 0.43733875081185786
+      }
+    },
+    "paptowel": {
+      "category_id": 2,
+      "n_brands": 4,
+      "purchases_per_household_quarter": 0.7594357533414338,
+      "log_price_mean": 0.6957536640454894,
+      "log_price_sd": 0.30912797605500386,
+      "promotion_frequency": 0.3666293292400451,
+      "price_variance_shares": {
+        "between_brands": 0.3337486134247353,
+        "common_quarter": 0.2601425956716918,
+        "brand_quarter": 0.053833881551410945,
+        "within_brand_quarter": 0.35227490935216205
+      },
+      "price_quarter_persistence": {
+        "common_quarter": 0.9895227085964863,
+        "brand_quarter": 0.8097827295151441
+      }
+    },
+    "soda": {
+      "category_id": 3,
+      "n_brands": 6,
+      "purchases_per_household_quarter": 3.9570866241393277,
+      "log_price_mean": 1.466628837734312,
+      "log_price_sd": 0.28334888219616317,
+      "promotion_frequency": 0.7701570680628272,
+      "price_variance_shares": {
+        "between_brands": 0.5006851692156677,
+        "common_quarter": 0.12669884758834815,
+        "brand_quarter": 0.013048277318305808,
+        "within_brand_quarter": 0.35956770587767833
+      },
+      "price_quarter_persistence": {
+        "common_quarter": 0.9759117741836837,
+        "brand_quarter": 0.2358627582137686
+      }
+    },
+    "toitisu": {
+      "category_id": 4,
+      "n_brands": 5,
+      "purchases_per_household_quarter": 1.1119063892264074,
+      "log_price_mean": -0.5465642335576554,
+      "log_price_sd": 0.3023727179927031,
+      "promotion_frequency": 0.4205866478248496,
+      "price_variance_shares": {
+        "between_brands": 0.31929312640769414,
+        "common_quarter": 0.25988549009349454,
+        "brand_quarter": 0.027133262172646926,
+        "within_brand_quarter": 0.39368812132616443
+      },
+      "price_quarter_persistence": {
+        "common_quarter": 0.9848663654415386,
+        "brand_quarter": 0.6732789865689995
+      }
+    },
+    "coldcer": {
+      "category_id": 5,
+      "n_brands": 6,
+      "purchases_per_household_quarter": 3.3605584244633455,
+      "log_price_mean": 1.1478273471841651,
+      "log_price_sd": 0.23102987125124452,
+      "promotion_frequency": 0.6299394681968493,
+      "price_variance_shares": {
+        "between_brands": 0.46357991635972606,
+        "common_quarter": 0.10508423128180892,
+        "brand_quarter": 0.040658521446344485,
+        "within_brand_quarter": 0.39067733091212054
+      },
+      "price_quarter_persistence": {
+        "common_quarter": 0.981347482651601,
+        "brand_quarter": 0.7230244063515197
+      }
+    },
+    "mustard": {
+      "category_id": 6,
+      "n_brands": 3,
+      "purchases_per_household_quarter": 0.22175602470635886,
+      "log_price_mean": 0.6586253026474377,
+      "log_price_sd": 0.3044404395006509,
+      "promotion_frequency": 0.29591039534649866,
+      "price_variance_shares": {
+        "between_brands": 0.3016465780099711,
+        "common_quarter": 0.21097178156819466,
+        "brand_quarter": 0.0332731021483417,
+        "within_brand_quarter": 0.4541085382734926
+      },
+      "price_quarter_persistence": {
+        "common_quarter": 0.8020524153998522,
+        "brand_quarter": 0.6867775106123367
+      }
+    },
+    "ketchup": {
+      "category_id": 7,
+      "n_brands": 3,
+      "purchases_per_household_quarter": 0.4336965876873228,
+      "log_price_mean": -0.06901101230523532,
+      "log_price_sd": 0.29115580528546636,
+      "promotion_frequency": 0.3960988573978157,
+      "price_variance_shares": {
+        "between_brands": 0.12499776435014318,
+        "common_quarter": 0.11301669506766573,
+        "brand_quarter": 0.04939667750853035,
+        "within_brand_quarter": 0.7125888630736606
+      },
+      "price_quarter_persistence": {
+        "common_quarter": 0.5961606808479439,
+        "brand_quarter": 0.414525937570459
+      }
+    }
+  },
+  "purchases_per_household_total": 509.165552855407,
+  "household_activity": {
+    "targets": {
+      "sd_log_household_total": 0.8377167188879665,
+      "cross_category_correlation": 0.41740758885450124,
+      "cv_household_category_total": [
+        1.393694797119222,
+        1.5420251919954664,
+        1.0299378486788815,
+        1.1632678918387673,
+        0.9854858861762898,
+        1.218730560438614,
+        1.0407733691504781
+      ],
+      "active_share_mean": 0.8306184183880112,
+      "active_share_sd": 0.18063050199121372,
+      "active_lag1_autocorrelation": 0.5507726604289767
+    },
+    "parameters": {
+      "shopping_level_shape": 2.3088076497593293,
+      "category_taste_shape": [
+        1.0414071662313673,
+        0.7981037747800489,
+        2.6163078800812394,
+        1.755014572070561,
+        3.1119160382447695,
+        1.644577171790684,
+        2.713379594808142
+      ],
+      "presence_mean": 0.8504834224928498,
+      "presence_concentration": 6.153240336155261,
+      "presence_persistence": 0.6769597435495436,
+      "volume_trend_per_quarter": -0.014990194566690119
+    },
+    "achieved": {
+      "sd_log_household_total": 0.8445367139100545,
+      "cross_category_correlation": 0.4121066209220424,
+      "cv_household_category_total": [
+        1.3746411485339864,
+        1.5253506475513205,
+        1.0217609072936673,
+        1.1993242931405732,
+        0.9840546834196329,
+        1.2403165281715172,
+        1.0462879476844418
+      ],
+      "active_share_mean": 0.8370854166666668,
+      "active_share_sd": 0.17479633981387135,
+      "active_lag1_autocorrelation": 0.5491861184085053
+    },
+    "fit": {
+      "loss": 0.0025911780872554177,
+      "n_evaluations": 262,
+      "converged": true,
+      "message": "Optimization terminated successfully.",
+      "seed": 20261203,
+      "n_simulated_households": 10000
+    }
+  }
+}
