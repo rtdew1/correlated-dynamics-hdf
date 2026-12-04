@@ -1,8 +1,8 @@
 {
  "package": "public repository",
  "which": "public",
- "built_at": "2026-12-03T17:47:17-05:00",
- "source_commit": "ad1228ae967ec86cded38692000aff857a32060b",
+ "built_at": "2026-12-03T21:27:01-05:00",
+ "source_commit": "fe36ba62837a056ea730e643fe8d641f36e9c5ac",
  "source_dirty": false,
  "data_processing_present": false,
  "simulated_panel": {
@@ -14,11 +14,11 @@
   }
  },
  "n_files": 149,
- "total_bytes": 8325993,
+ "total_bytes": 8326120,
  "by_top_folder": {
   ".": {
    "files": 3,
-   "bytes": 7103
+   "bytes": 7230
   },
   "data": {
    "files": 19,
@@ -42,7 +42,7 @@
   }
  },
  "forbidden_token_scan": {
-  "tokens": 58,
+  "tokens": 62,
   "hits": 0
  },
  "files": [
@@ -58,8 +58,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 5759,
-   "sha256": "d7c44ee66c6f834c412f2efa917503a710c59d2651d59b7ce16e6befe55479c1"
+   "bytes": 5886,
+   "sha256": "69dc4078646caafd4d13831d179491f5585fcd2c4b88284e96f7a0c1246fa578"
   },
   {
    "path": "data/README.md",
@@ -794,9 +794,9 @@
  ],
  "verification": {
   "which": "public",
-  "source_commit": "ad1228ae967ec86cded38692000aff857a32060b",
-  "export_built_at": "2026-12-03T17:47:17-05:00",
-  "checked_at": "2026-12-03T17:47:27-0500",
+  "source_commit": "fe36ba62837a056ea730e643fe8d641f36e9c5ac",
+  "export_built_at": "2026-12-03T21:27:01-05:00",
+  "checked_at": "2026-12-03T21:30:40-0500",
   "scratch_copy": "a copy of the export outside it",
   "copy_matches_export_json": {
    "files": 149,
@@ -809,7 +809,7 @@
   "fresh_venv": {
    "command": "JAX_EXTRA=cpu PYTHON=python3.11 bash environment/setup_env.sh",
    "exit_code": 0,
-   "seconds": 45.8,
+   "seconds": 56.3,
    "last_lines": [
     "python 3.11.5",
     "jax 0.4.19 numpyro 0.13.2 arviz 0.17.0",
@@ -824,7 +824,7 @@
   "tiny_example": {
    "command": "HDF_WARMUP=10 HDF_SAMPLES=10 HDF_TREE_DEPTH=5 GPDH_WARMUP=10 GPDH_SAMPLES=10 GPDH_TREE_DEPTH=5 CML_WARMUP=10 CML_SAMPLES=10 CML_TREE_DEPTH=5 OUT_DIR=simulated_example/outputs_tiny_check PYTHON=<venv python> bash simulated_example/run_example.sh",
    "exit_code": 0,
-   "seconds": 558.7,
+   "seconds": 518.7,
    "stages_completed": [
     "simulate",
     "fit_hdf",
@@ -857,29 +857,31 @@
     "cml": 0.14725024966424463
    },
    "panel_shipped_in_export": false,
+   "panel_expected_in_export": false,
+   "panel_shipped_hashes": {},
    "panel_written": {
     "simulated_example/data/cat.csv": "19bcc0498159b5d1204427629f951c00da08eb096e77c8bf37fb9f495921fac6",
     "simulated_example/data/truth.npz": "2e2f3564375e972c125d44cf52e778d9be885b673694ac4c5d1f1655fc8e5a9d"
    },
    "panel_matches_export_record": true,
    "last_lines": [
-    "[17:57:14] fig17",
-    "[17:57:18] tab15",
-    "[17:57:24] recovery"
+    "[21:39:59] fig17",
+    "[21:40:03] tab15",
+    "[21:40:08] recovery"
    ]
   },
   "forbidden_token_scan": {
-   "tokens": 58,
+   "tokens": 62,
    "hits": [],
    "soft_mentions": {}
   },
   "size": {
    "files": 150,
-   "bytes": 8351276,
+   "bytes": 8351403,
    "by_top_folder": {
     ".": {
      "files": 3,
-     "bytes": 7103
+     "bytes": 7230
     },
     "data": {
      "files": 19,

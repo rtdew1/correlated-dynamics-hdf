@@ -116,8 +116,8 @@ sequence.
 ## The paper's results
 
 The journal's replication package, archived with the article, holds the paper's exhibits computed from the
-paper's chains, the data-cleaning scripts and instructions for placing the chains, which the authors share on
-request.
+paper's chains, the data-cleaning scripts and instructions for placing the chains. The chains themselves are in
+a shared folder: <https://www.dropbox.com/scl/fo/ndow5gal2we16qqkx2126/AIBNJ_Fm_dssbUc8M-qJGDU?rlkey=pprc32scpt64mukgeuliwvqda&dl=0>.
 
 ## Acknowledgment
 
