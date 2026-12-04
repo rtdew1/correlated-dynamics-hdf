@@ -1,8 +1,8 @@
 {
  "package": "public repository",
  "which": "public",
- "built_at": "2026-12-03T21:27:01-05:00",
- "source_commit": "fe36ba62837a056ea730e643fe8d641f36e9c5ac",
+ "built_at": "2026-12-03T22:12:44-05:00",
+ "source_commit": "d4f4982e4e101b17df0d63e1d18c1ee2e09f4cc0",
  "source_dirty": false,
  "data_processing_present": false,
  "simulated_panel": {
@@ -794,9 +794,9 @@
  ],
  "verification": {
   "which": "public",
-  "source_commit": "fe36ba62837a056ea730e643fe8d641f36e9c5ac",
-  "export_built_at": "2026-12-03T21:27:01-05:00",
-  "checked_at": "2026-12-03T21:30:40-0500",
+  "source_commit": "d4f4982e4e101b17df0d63e1d18c1ee2e09f4cc0",
+  "export_built_at": "2026-12-03T22:12:44-05:00",
+  "checked_at": "2026-12-03T22:14:40-0500",
   "scratch_copy": "a copy of the export outside it",
   "copy_matches_export_json": {
    "files": 149,
@@ -809,7 +809,7 @@
   "fresh_venv": {
    "command": "JAX_EXTRA=cpu PYTHON=python3.11 bash environment/setup_env.sh",
    "exit_code": 0,
-   "seconds": 56.3,
+   "seconds": 45.6,
    "last_lines": [
     "python 3.11.5",
     "jax 0.4.19 numpyro 0.13.2 arviz 0.17.0",
@@ -824,7 +824,7 @@
   "tiny_example": {
    "command": "HDF_WARMUP=10 HDF_SAMPLES=10 HDF_TREE_DEPTH=5 GPDH_WARMUP=10 GPDH_SAMPLES=10 GPDH_TREE_DEPTH=5 CML_WARMUP=10 CML_SAMPLES=10 CML_TREE_DEPTH=5 OUT_DIR=simulated_example/outputs_tiny_check PYTHON=<venv python> bash simulated_example/run_example.sh",
    "exit_code": 0,
-   "seconds": 518.7,
+   "seconds": 534.6,
    "stages_completed": [
     "simulate",
     "fit_hdf",
@@ -865,9 +865,9 @@
    },
    "panel_matches_export_record": true,
    "last_lines": [
-    "[21:39:59] fig17",
-    "[21:40:03] tab15",
-    "[21:40:08] recovery"
+    "[22:24:04] fig17",
+    "[22:24:08] tab15",
+    "[22:24:14] recovery"
    ]
   },
   "forbidden_token_scan": {
